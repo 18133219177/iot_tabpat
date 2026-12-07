@@ -2,7 +2,17 @@
 
 Android 客户端支持 BLE 配网、MQTT 设备控制、多会话聊天和记忆管理。ESP32-S3 支持按键录音、中文语音播报与嘴型动画。
 
-## App 实机截图
+## App 功能预览
+
+### 设备与桌宠控制
+
+| 设备首页 | 屏幕表情 | 灯光控制 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/device-overview.png" width="240" alt="设备概览中的环境指标、待机开关和功能入口"> | <img src="docs/screenshots/device-expressions.png" width="240" alt="选择桌宠表情、触发摸头互动或启用环境联动"> | <img src="docs/screenshots/device-lighting.png" width="240" alt="调节亮度、选择灯光颜色和切换呼吸场景"> |
+
+这组三张截图来自 Android 模拟器。演示设备处于离线状态，首页显示的是初始读数。
+
+### 聊天与个性化
 
 | 开始对话 | 查询房间环境 | 自定义桌宠 |
 | :---: | :---: | :---: |
