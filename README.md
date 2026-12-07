@@ -2,6 +2,14 @@
 
 Android 客户端支持 BLE 配网、MQTT 设备控制、多会话聊天和记忆管理。ESP32-S3 支持按键录音、中文语音播报与嘴型动画。
 
+## App 实机截图
+
+| 开始对话 | 查询房间环境 | 自定义桌宠 |
+| :---: | :---: | :---: |
+| <img src="docs/screenshots/chat-home.png" width="240" alt="聊天首页，提供看看房间、陪我专注和和你聊聊三个入口"> | <img src="docs/screenshots/environment-chat.png" width="240" alt="桌宠回复房间温湿度和空气质量，界面提供停止播报按钮"> | <img src="docs/screenshots/voice-settings.png" width="240" alt="深色模式下设置伙伴名称、外观和说话语气"> |
+
+## 项目结构
+
 - android/ — Kotlin 与 Jetpack Compose 客户端
 - firmware/ble-prov-mqtt/ — ESP-IDF 固件
 - ai-gateway/ — 对话、识别、语音合成调度与 SQLite 记忆存储
